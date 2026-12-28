@@ -1,17 +1,17 @@
 <div align="center">
 
-# 🚀 GIT & GITHUB MASTERY
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F2027,50:203A43,100:2C5364&text=GIT%20%26%20GITHUB%20MASTERY&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Complete%20Developer%20Learning%20Guide&descAlignY=58&descSize=17" width="100%"/>
 
-### Complete Learning Guide — Beginner to Professional
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Learn+Git+from+Zero+to+Advanced;Master+GitHub+Like+a+Pro;100%25+Practical+Learning;Build+Real-World+Development+Skills" alt="Animated typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Welcome+to+Git+%26+GitHub+Mastery;From+Beginner+to+Professional;Learn.+Practice.+Build.+Collaborate.;Master+Version+Control+Step+by+Step." />
 
 <br/>
 
-[![Git](https://img.shields.io/badge/Git-Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-Developer%20Platform-181717?style=for-the-badge&logo=github)](https://github.com/)
-[![Learning](https://img.shields.io/badge/Learning-Beginner%20to%20Pro-2ea44f?style=for-the-badge)](#-learning-roadmap)
-[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
+![Git](https://img.shields.io/badge/Git-Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-Developer%20Platform-181717?style=for-the-badge&logo=github)
+![Level](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-00C853?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
+
+### 🚀 Your Complete Roadmap to Git and GitHub
 
 **Learn • Practice • Build • Collaborate • Grow**
 
@@ -19,154 +19,105 @@
 
 ---
 
-## 👋 Welcome to Git & GitHub Mastery!
+# 🌟 About This Repository
 
-Welcome to a complete learning repository designed to help students, beginners, developers, and aspiring software engineers master **Git and GitHub from basic to advanced levels**.
+Welcome to **Git & GitHub Mastery**, a complete educational resource created to help students, beginners and developers understand version control and professional GitHub workflows.
 
-This repository provides structured notes, practical commands, real-world examples, hands-on projects, troubleshooting solutions, interview preparation, and useful learning resources.
+This repository covers everything from basic Git commands to advanced development practices through structured notes, practical examples, projects, troubleshooting guides and interview preparation.
 
-Whether you are starting your first Git repository or learning professional collaboration workflows, this guide will help you develop practical version-control skills.
+🎯 **Our mission:** Make Git and GitHub easy to understand through practical, structured learning.
 
-## 🎯 What Will You Learn?
+## 📚 Learning Modules
 
-- Understand version control and Git fundamentals.
-- Create and manage Git repositories.
-- Learn essential Git commands with examples.
-- Upload and maintain projects on GitHub.
-- Work with branches, merging, and conflict resolution.
-- Understand pull requests and collaborative development.
-- Explore advanced Git techniques.
-- Follow professional development workflows.
-- Solve common Git and GitHub problems.
-- Prepare for technical interviews.
-
----
-
-## 📚 Learning Roadmap
-
-| Module | Topic | Learning Focus |
-|:---:|---|---|
+| No. | Module | Topics |
+|---|---|---|
 | 01 | Introduction to Git | Version control, installation, configuration |
-| 02 | Git Fundamentals | Repository, staging, commits, history |
-| 03 | GitHub Fundamentals | Remote repositories, push, pull, clone |
+| 02 | Git Fundamentals | Init, add, commit, status, log |
+| 03 | GitHub Fundamentals | Repositories, clone, push, pull |
 | 04 | Branching & Merging | Branches, merge, conflicts |
-| 05 | Advanced Git | Reset, revert, rebase, stash, cherry-pick |
-| 06 | GitHub Professional Features | Issues, pull requests, releases, Actions |
-| 07 | Professional Workflows | Team collaboration and development workflows |
-| 08 | Git Security | SSH, authentication, secrets, best practices |
-| 09 | Real-World Development | Practical Git and GitHub project workflows |
-| 10 | Interview & Practical Preparation | Interview questions, challenges, revision |
+| 05 | Advanced Git | Rebase, stash, reset, revert |
+| 06 | GitHub Professional Features | Issues, PRs, Actions, releases |
+| 07 | Professional Workflows | Team collaboration, Git Flow |
+| 08 | Git Security | SSH, tokens, secrets, security |
+| 09 | Real-World Development | Practical developer workflows |
+| 10 | Interview Preparation | Questions, answers, practical challenges |
 
----
+## 💻 Essential Git Commands
 
-## 💻 Git Command Reference
-
-Some essential commands to get started:
-
-| Command | Description |
+| Command | Purpose |
 |---|---|
-| `git --version` | Check Git installation |
-| `git init` | Initialize a repository |
-| `git status` | Check repository status |
-| `git add .` | Stage all changes |
-| `git commit -m "message"` | Save changes |
+| `git init` | Initialize repository |
+| `git clone <url>` | Clone repository |
+| `git status` | Check file status |
+| `git add .` | Stage changes |
+| `git commit -m "message"` | Commit changes |
 | `git log` | View commit history |
 | `git branch` | List branches |
-| `git switch -c feature` | Create and switch to a branch |
-| `git merge branch-name` | Merge a branch |
-| `git clone URL` | Clone a repository |
-| `git remote -v` | View remote repositories |
-| `git push` | Upload commits |
-| `git pull` | Download and integrate changes |
-| `git fetch` | Download remote updates |
+| `git switch -c branch` | Create and switch branch |
+| `git merge branch` | Merge branches |
 | `git stash` | Temporarily save changes |
+| `git fetch` | Fetch remote updates |
+| `git pull` | Pull remote changes |
+| `git push` | Push commits to remote |
 
----
+## 🛠️ What Makes This Repository Special?
 
-## 🛠️ Practical Learning
-
-This repository focuses on learning through practice.
-
-You will explore:
-
-- Creating your first Git repository.
-- Uploading a project to GitHub.
-- Managing project updates.
-- Creating and merging branches.
-- Resolving merge conflicts.
-- Collaborating through pull requests.
-- Maintaining professional repositories.
-- Understanding real-world team workflows.
-
----
-
-## 🌟 Why This Repository?
-
-✅ Beginner-friendly explanations  
-✅ Structured learning from basic to advanced  
-✅ Practical commands with examples  
-✅ Real-world development scenarios  
-✅ Git and GitHub best practices  
-✅ Troubleshooting guidance  
-✅ Interview preparation  
-✅ Official documentation and free resources  
-
----
-
-## 📖 Recommended Learning Resources
-
-| Resource | Purpose |
-|---|---|
-| [Official Git Documentation](https://git-scm.com/doc) | Complete Git documentation |
-| [GitHub Documentation](https://docs.github.com/) | GitHub guides and features |
-| [Pro Git Book](https://git-scm.com/book/en/v2) | Detailed Git learning |
-| [GitHub Skills](https://skills.github.com/) | Interactive GitHub courses |
-| [Learn Git Branching](https://learngitbranching.js.org/) | Visual Git practice |
-| [Atlassian Git Tutorials](https://www.atlassian.com/git/tutorials) | Git concepts and workflows |
-
----
+- 📖 Beginner-friendly notes.
+- 💻 Practical Git commands.
+- 🌳 Branching and merging examples.
+- 🔄 Professional development workflows.
+- 🧩 Real-world practice scenarios.
+- 🛡️ Git security and best practices.
+- 🎯 Interview preparation.
+- 🔧 Troubleshooting solutions.
+- 🌐 Official learning resources.
 
 ## 🚀 Getting Started
 
-Clone this repository:
+Clone the repository:
 
 ```bash
 git clone https://github.com/Yashawantha26/git-github-mastery.git
 ```
 
-Navigate into the project:
+Enter the project directory:
 
 ```bash
 cd git-github-mastery
 ```
 
-Open the repository in VS Code:
+Open in VS Code:
 
 ```bash
 code .
 ```
 
-Start learning from Module 01 and progress through the roadmap.
+Start with Module 01 and continue through the learning roadmap.
 
----
+## 🌐 Official Learning Resources
 
-## 🤝 Contributions
+| Resource | Description |
+|---|---|
+| [Git Official Documentation](https://git-scm.com/doc) | Official Git documentation |
+| [GitHub Docs](https://docs.github.com/) | GitHub guides |
+| [Pro Git Book](https://git-scm.com/book/en/v2) | Comprehensive Git book |
+| [GitHub Skills](https://skills.github.com/) | Interactive learning |
+| [Learn Git Branching](https://learngitbranching.js.org/) | Visual Git practice |
+| [Atlassian Git Tutorials](https://www.atlassian.com/git/tutorials) | Git tutorials |
 
-Learning is better when we learn together!
+## 🤝 Contributing
 
-Contributions, suggestions, corrections, and improvements are welcome.
+Contributions are welcome!
 
 1. Fork this repository.
 2. Create a new branch.
-3. Make your improvements.
-4. Commit your changes.
+3. Make your changes.
+4. Commit your improvements.
 5. Submit a pull request.
 
-Let's make Git and GitHub learning easier for everyone!
+Let's improve developer learning together!
 
----
-
-## 👨‍💻 About the Author
+## 👨‍💻 About the Developer
 
 <div align="center">
 
@@ -174,34 +125,36 @@ Let's make Git and GitHub learning easier for everyone!
 
 **Computer Science Engineering Student | Aspiring Software Engineer | AI & Python Enthusiast**
 
-Passionate about software development, open-source technologies, artificial intelligence, and building practical solutions.
+Passionate about software development, artificial intelligence, open-source technologies and building real-world applications.
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Yashawantha26-181717?style=for-the-badge&logo=github)](https://github.com/Yashawantha26)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/yashawantha-h-m-48813833/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YashawanthaHM/)
+<a href="https://github.com/Yashawantha26">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/yashawantha-h-m-48813833a/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="https://leetcode.com/u/YashawanthaHM/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
 
 </div>
 
 ---
 
-## ⭐ Support This Repository
-
-If you find this repository useful:
-
-- ⭐ Star this repository.
-- 🍴 Fork it and practise.
-- 📢 Share it with your friends.
-- 💡 Contribute improvements.
-- 📚 Keep learning and building!
-
 <div align="center">
 
-### 💡 Learn Today. Build Tomorrow. Grow Every Day.
+### ⭐ Support This Project
 
-**Developed and Maintained by Yashawantha H M**
+If you find this repository useful, please give it a star ⭐
 
-*Empowering developers through practical learning.*
+**Learn Today. Build Tomorrow. Grow Every Day.**
+
+### Developed and Maintained by Yashawantha H M
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%"/>
 
 </div>
