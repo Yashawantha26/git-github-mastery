@@ -2,240 +2,167 @@
 
 # 🚀 GIT & GITHUB MASTERY
 
-### The Complete Journey from Beginner to Professional
+### Complete Learning Guide — Beginner to Professional
 
-**Learn Git • Master GitHub • Build Like a Professional**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Learn+Git+from+Zero+to+Advanced;Master+GitHub+Like+a+Pro;100%25+Practical+Learning;Build+Real-World+Development+Skills" alt="Animated typing introduction" />
 
-<p>
-<img src="https://img.shields.io/badge/Git-Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white">
-<img src="https://img.shields.io/badge/GitHub-Collaboration-181717?style=for-the-badge&logo=github">
-<img src="https://img.shields.io/badge/Level-Basic_to_Pro-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge">
-</p>
+<br/>
 
-**A Complete Practical Learning Resource for Computer Science Students and Developers**
+[![Git](https://img.shields.io/badge/Git-Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-Developer%20Platform-181717?style=for-the-badge&logo=github)](https://github.com/)
+[![Learning](https://img.shields.io/badge/Learning-Beginner%20to%20Pro-2ea44f?style=for-the-badge)](#-learning-roadmap)
+[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
-[Explore Notes](#-learning-roadmap) • [Commands](#-git-command-reference) • [Projects](#-practical-projects) • [Resources](#-learning-resources)
+**Learn • Practice • Build • Collaborate • Grow**
 
 </div>
 
 ---
 
-## 📌 About the Project
+## 👋 Welcome to Git & GitHub Mastery!
 
-Welcome to **Git & GitHub Mastery**, a structured and comprehensive learning resource designed to help students and developers master version control and collaborative software development.
+Welcome to a complete learning repository designed to help students, beginners, developers, and aspiring software engineers master **Git and GitHub from basic to advanced levels**.
 
-This repository takes you from the fundamentals of Git to advanced Git operations and professional GitHub workflows.
+This repository provides structured notes, practical commands, real-world examples, hands-on projects, troubleshooting solutions, interview preparation, and useful learning resources.
 
-It combines theoretical explanations, practical commands, real-world examples, hands-on projects, interview preparation, and useful learning resources in one place.
+Whether you are starting your first Git repository or learning professional collaboration workflows, this guide will help you develop practical version-control skills.
 
-### 🎯 Project Objectives
+## 🎯 What Will You Learn?
 
-- Understand Git and distributed version control.
-- Master essential and advanced Git commands.
-- Learn professional GitHub repository management.
-- Understand branching, merging and conflict resolution.
-- Collaborate through Pull Requests and code reviews.
-- Explore GitHub Actions and CI/CD fundamentals.
-- Apply Git in real-world development projects.
+- Understand version control and Git fundamentals.
+- Create and manage Git repositories.
+- Learn essential Git commands with examples.
+- Upload and maintain projects on GitHub.
+- Work with branches, merging, and conflict resolution.
+- Understand pull requests and collaborative development.
+- Explore advanced Git techniques.
+- Follow professional development workflows.
+- Solve common Git and GitHub problems.
 - Prepare for technical interviews.
 
 ---
 
-## ⭐ What Makes This Repository Useful?
+## 📚 Learning Roadmap
 
-| Feature | Details |
-|---|---|
-| 📚 10 Modules | Complete structured learning roadmap |
-| 💻 Command Reference | Basic, intermediate and advanced commands |
-| 🛠️ Practical Projects | 10 hands-on implementation projects |
-| 🎯 Interview Preparation | Git and GitHub questions |
-| 🔍 Troubleshooting | Common errors and solutions |
-| 🌐 Learning Resources | Official documentation and platforms |
-| 👨‍💻 Real-World Workflows | Professional development practices |
-| 🔐 Security | Git authentication and secret management |
-
----
-
-## 🗺️ Learning Roadmap
-
-Follow the modules in sequence.
-
-| No. | Module | Learning Topics |
+| Module | Topic | Learning Focus |
 |:---:|---|---|
-| 01 | Introduction to Version Control | Git, GitHub, VCS Architecture |
-| 02 | Git Fundamentals | Init, Add, Commit, Status, Log |
-| 03 | GitHub Fundamentals | Clone, Push, Pull, Fetch, Remote |
-| 04 | Branching & Merging | Branches, Merge, Conflicts |
-| 05 | Advanced Git | Rebase, Stash, Cherry-pick, Reflog |
-| 06 | GitHub Features | Pull Requests, Issues, Actions |
-| 07 | Professional Workflows | Git Flow, GitHub Flow, Collaboration |
-| 08 | Git Security | SSH, Tokens, Secrets |
-| 09 | Real-World Development | Git with Modern Technologies |
-| 10 | Interview Preparation | Questions, Exercises, Challenges |
-
-### 📖 Explore All Modules
-
-All detailed learning materials are available inside the documentation folder.
-
-1. [Introduction to Version Control](git-github-mastery/01-Introduction/README.md)
-2. [Git Fundamentals](git-github-mastery/02-Git-Fundamentals/README.md)
-3. [GitHub Fundamentals](git-github-mastery/03-GitHub-Fundamentals/README.md)
-4. [Branching and Merging](git-github-mastery/04-Branching-Merging/README.md)
-5. [Advanced Git](git-github-mastery/05-Advanced-Git/README.md)
-6. [GitHub Features](git-github-mastery/06-GitHub-Features/README.md)
-7. [Professional Workflows](git-github-mastery/07-Professional-Workflows/README.md)
-8. [Git Security](git-github-mastery/08-Git-Security/README.md)
-9. [Real-World Development](git-github-mastery/09-Real-World-Development/README.md)
-10. [Interview Preparation](git-github-mastery/10-Interview-Preparation/README.md)
+| 01 | Introduction to Git | Version control, installation, configuration |
+| 02 | Git Fundamentals | Repository, staging, commits, history |
+| 03 | GitHub Fundamentals | Remote repositories, push, pull, clone |
+| 04 | Branching & Merging | Branches, merge, conflicts |
+| 05 | Advanced Git | Reset, revert, rebase, stash, cherry-pick |
+| 06 | GitHub Professional Features | Issues, pull requests, releases, Actions |
+| 07 | Professional Workflows | Team collaboration and development workflows |
+| 08 | Git Security | SSH, authentication, secrets, best practices |
+| 09 | Real-World Development | Practical Git and GitHub project workflows |
+| 10 | Interview & Practical Preparation | Interview questions, challenges, revision |
 
 ---
 
 ## 💻 Git Command Reference
 
-Learn and practice essential Git commands.
+Some essential commands to get started:
 
 | Command | Description |
 |---|---|
+| `git --version` | Check Git installation |
 | `git init` | Initialize a repository |
-| `git clone` | Clone a remote repository |
 | `git status` | Check repository status |
-| `git add .` | Stage changes |
-| `git commit` | Save changes |
+| `git add .` | Stage all changes |
+| `git commit -m "message"` | Save changes |
 | `git log` | View commit history |
-| `git branch` | Manage branches |
-| `git switch` | Switch branches |
-| `git merge` | Merge branches |
-| `git fetch` | Fetch remote changes |
+| `git branch` | List branches |
+| `git switch -c feature` | Create and switch to a branch |
+| `git merge branch-name` | Merge a branch |
+| `git clone URL` | Clone a repository |
+| `git remote -v` | View remote repositories |
+| `git push` | Upload commits |
 | `git pull` | Download and integrate changes |
-| `git push` | Upload local commits |
+| `git fetch` | Download remote updates |
 | `git stash` | Temporarily save changes |
-| `git rebase` | Reapply commits |
-| `git cherry-pick` | Apply a specific commit |
-| `git revert` | Reverse a commit |
-| `git reflog` | Inspect reference history |
-
-### Complete Command Documentation
-
-- [Basic Git Commands](git-github-mastery/Command-Reference/BASIC-COMMANDS.md)
-- [Intermediate Git Commands](git-github-mastery/Command-Reference/INTERMEDIATE-COMMANDS.md)
-- [Advanced Git Commands](git-github-mastery/Command-Reference/ADVANCED-COMMANDS.md)
-- [Complete Git Command Cheat Sheet](git-github-mastery/Command-Reference/COMMANDS-CHEATSHEET.md)
 
 ---
 
-## 🛠️ Practical Projects
+## 🛠️ Practical Learning
 
-Learn Git and GitHub through real-world implementation.
+This repository focuses on learning through practice.
 
-| No. | Project |
-|:---:|---|
-| 01 | Create and Push Your First Repository |
-| 02 | Update an Existing Repository |
-| 03 | Work with Multiple Branches |
-| 04 | Create and Merge Pull Requests |
-| 05 | Resolve Merge Conflicts |
-| 06 | Contribute to Open Source |
-| 07 | Undo Mistakes and Recover Commits |
-| 08 | Collaborate with a Development Team |
-| 09 | GitHub Actions Automation |
-| 10 | Deploy Websites Using GitHub Pages |
+You will explore:
 
-[Explore All Practical Projects](git-github-mastery/Practical-Projects/README.md)
+- Creating your first Git repository.
+- Uploading a project to GitHub.
+- Managing project updates.
+- Creating and merging branches.
+- Resolving merge conflicts.
+- Collaborating through pull requests.
+- Maintaining professional repositories.
+- Understanding real-world team workflows.
 
 ---
 
-## 🎯 Interview Preparation
+## 🌟 Why This Repository?
 
-Prepare for technical interviews with:
-
-- Git Interview Questions and Answers.
-- GitHub Interview Questions and Answers.
-- Practical Git Exercises.
-- Real-World Development Scenarios.
-- Git Command Challenges.
-- Mini Projects and Case Studies.
-
-[Explore Interview Preparation](git-github-mastery/10-Interview-Preparation/README.md)
+✅ Beginner-friendly explanations  
+✅ Structured learning from basic to advanced  
+✅ Practical commands with examples  
+✅ Real-world development scenarios  
+✅ Git and GitHub best practices  
+✅ Troubleshooting guidance  
+✅ Interview preparation  
+✅ Official documentation and free resources  
 
 ---
 
-## 🔍 Troubleshooting
+## 📖 Recommended Learning Resources
 
-Understand and resolve common Git problems:
-
-- Authentication failures.
-- Remote origin already exists.
-- Push rejected errors.
-- Merge conflicts.
-- Detached HEAD state.
-- Lost commits.
-- Branch synchronization issues.
-- Accidental commits.
-
-[Explore Troubleshooting Guide](git-github-mastery/Troubleshooting/COMMON-ERRORS.md)
-
----
-
-## 🌐 Learning Resources
-
-Continue your learning using official documentation and trusted platforms.
-
-| Resource | Website |
+| Resource | Purpose |
 |---|---|
-| Git Official Website | [git-scm.com](https://git-scm.com/) |
-| Git Documentation | [Git Docs](https://git-scm.com/doc) |
-| Pro Git Book | [Read Online](https://git-scm.com/book/en/v2) |
-| GitHub | [github.com](https://github.com/) |
-| GitHub Documentation | [GitHub Docs](https://docs.github.com/) |
-| GitHub Skills | [skills.github.com](https://skills.github.com/) |
-| Learn Git Branching | [Interactive Practice](https://learngitbranching.js.org/) |
-| Atlassian Tutorials | [Git Tutorials](https://www.atlassian.com/git/tutorials) |
-
-More resources: [Official Resources](git-github-mastery/Resources/OFFICIAL-RESOURCES.md)
+| [Official Git Documentation](https://git-scm.com/doc) | Complete Git documentation |
+| [GitHub Documentation](https://docs.github.com/) | GitHub guides and features |
+| [Pro Git Book](https://git-scm.com/book/en/v2) | Detailed Git learning |
+| [GitHub Skills](https://skills.github.com/) | Interactive GitHub courses |
+| [Learn Git Branching](https://learngitbranching.js.org/) | Visual Git practice |
+| [Atlassian Git Tutorials](https://www.atlassian.com/git/tutorials) | Git concepts and workflows |
 
 ---
 
 ## 🚀 Getting Started
 
-### 1. Clone This Repository
+Clone this repository:
 
 ```bash
 git clone https://github.com/Yashawantha26/git-github-mastery.git
 ```
 
-### 2. Navigate to the Project
+Navigate into the project:
 
 ```bash
 cd git-github-mastery
 ```
 
-### 3. Open the Documentation
+Open the repository in VS Code:
 
-Open the `git-github-mastery` folder inside the cloned repository.
+```bash
+code .
+```
 
-Start with Module 01 and follow the learning roadmap.
-
-**No special software or paid subscription is required to read the Markdown notes.**
+Start learning from Module 01 and progress through the roadmap.
 
 ---
 
 ## 🤝 Contributions
 
-Knowledge grows when it is shared.
+Learning is better when we learn together!
 
-Contributions are welcome!
+Contributions, suggestions, corrections, and improvements are welcome.
 
-You can contribute by:
+1. Fork this repository.
+2. Create a new branch.
+3. Make your improvements.
+4. Commit your changes.
+5. Submit a pull request.
 
-- Improving existing documentation.
-- Adding practical examples.
-- Correcting technical mistakes.
-- Adding useful Git commands.
-- Sharing learning resources.
-- Improving tutorials.
-
-Read the [Contribution Guidelines](git-github-mastery/CONTRIBUTING.md).
+Let's make Git and GitHub learning easier for everyone!
 
 ---
 
@@ -247,37 +174,34 @@ Read the [Contribution Guidelines](git-github-mastery/CONTRIBUTING.md).
 
 **Computer Science Engineering Student | Aspiring Software Engineer | AI & Python Enthusiast**
 
-Passionate about software development, technology, problem-solving and continuous learning.
+Passionate about software development, open-source technologies, artificial intelligence, and building practical solutions.
 
-<a href="https://github.com/Yashawantha26">
-<img src="https://img.shields.io/badge/GitHub-Yashawantha26-181717?style=for-the-badge&logo=github">
-</a>
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Yashawantha26-181717?style=for-the-badge&logo=github)](https://github.com/Yashawantha26)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/yashawantha-h-m-48813833/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YashawanthaHM/)
 
 </div>
 
 ---
 
-## ⭐ Support
+## ⭐ Support This Repository
 
-If you find these notes useful:
+If you find this repository useful:
 
 - ⭐ Star this repository.
-- 🔄 Share it with fellow students and developers.
-- 🍴 Fork it and practice.
+- 🍴 Fork it and practise.
+- 📢 Share it with your friends.
 - 💡 Contribute improvements.
-
-Your support motivates continuous learning and knowledge sharing.
-
----
+- 📚 Keep learning and building!
 
 <div align="center">
 
-# 🚀 LEARN. PRACTICE. BUILD. COLLABORATE.
+### 💡 Learn Today. Build Tomorrow. Grow Every Day.
 
 **Developed and Maintained by Yashawantha H M**
 
 *Empowering developers through practical learning.*
-
-© 2026 Yashawantha H M
 
 </div>
