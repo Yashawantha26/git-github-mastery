@@ -1,19 +1,17 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Decorative banner showing a Git branch and merge" width="100%">
-
 # Git & GitHub Mastery
 
 ### Complete Beginner-to-Pro Guide
 
-<img src="assets/typing.svg" alt="Example Git commands: commit, switch and push" width="520">
+`$ git commit -m "Start learning"`
 
 <p>
-  <img src="assets/badge-git.svg" alt="Git" height="28">
-  <img src="assets/badge-github.svg" alt="GitHub" height="28">
-  <img src="assets/badge-level.svg" alt="Beginner to Pro" height="28">
-  <img src="assets/badge-modules.svg" alt="10 Modules" height="28">
-  <a href="LICENSE"><img src="assets/badge-license.svg" alt="MIT License" height="28"></a>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub">
+  <img src="https://img.shields.io/badge/Level-Beginner_to_Pro-1f6feb?style=for-the-badge" alt="Level Beginner to Pro">
+  <img src="https://img.shields.io/badge/Modules-10-22d3ee?style=for-the-badge" alt="Modules 10">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-334155?style=for-the-badge" alt="License MIT"></a>
 </p>
 
 A practical guide to version control and professional development, from your first commit to team workflows.
@@ -35,7 +33,7 @@ A practical guide to version control and professional development, from your fir
 - [About the Developer](#about-the-developer)
 - [Support and Contribute](#support-and-contribute)
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
 ## About This Repository
 
@@ -52,7 +50,7 @@ This repository is for **college students, beginners, developers, job seekers** 
 
 **Start here:** [Complete course index](git-github-mastery/README.md)
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
 ## Learning Roadmap
 
@@ -76,7 +74,7 @@ flowchart TD
 | 09 | [Real-World Development](git-github-mastery/09-Real-World-Development/README.md) | Language stacks, deployment, CI/CD |
 | 10 | [Interview and Practical Preparation](git-github-mastery/10-Interview-Preparation/README.md) | Questions, exercises, scenarios |
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
 ## Essential Git Commands
 
@@ -119,7 +117,7 @@ flowchart TD
 
 **Command reference:** [Cheat sheet](git-github-mastery/Command-Reference/COMMANDS-CHEATSHEET.md) · [Basic](git-github-mastery/Command-Reference/BASIC-COMMANDS.md) · [Intermediate](git-github-mastery/Command-Reference/INTERMEDIATE-COMMANDS.md) · [Advanced](git-github-mastery/Command-Reference/ADVANCED-COMMANDS.md)
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
 ## Git Workflow
 
@@ -144,7 +142,7 @@ flowchart TD
 | `git merge` | Combines another branch into your current branch |
 | `git pull` | Fetches, then integrates by merge or rebase |
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
 ## Practical Learning
 
@@ -169,7 +167,7 @@ flowchart TD
 - [100 Git interview questions](git-github-mastery/10-Interview-Preparation/GIT-INTERVIEW-QUESTIONS.md)
 - [50 GitHub interview questions](git-github-mastery/10-Interview-Preparation/GITHUB-INTERVIEW-QUESTIONS.md)
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
 ## Troubleshooting
 
@@ -184,7 +182,7 @@ flowchart TD
 
 Full guide: [Common errors and solutions](git-github-mastery/Troubleshooting/COMMON-ERRORS.md)
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
 ## Free Learning Resources
 
@@ -199,7 +197,7 @@ Full guide: [Common errors and solutions](git-github-mastery/Troubleshooting/COM
 
 More: [Official resources](git-github-mastery/Resources/OFFICIAL-RESOURCES.md) · [Videos](git-github-mastery/Resources/VIDEO-LEARNING.md) · [Practice platforms](git-github-mastery/Resources/PRACTICE-PLATFORMS.md)
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
 ## Quick Start
 
@@ -211,7 +209,7 @@ code .    # optional: opens the folder in VS Code
 
 The lessons are in the `git-github-mastery` folder. Begin with [Module 01](git-github-mastery/01-Introduction/README.md).
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
 ## About the Developer
 
@@ -224,9 +222,9 @@ The lessons are in the `git-github-mastery` folder. Begin with [Module 01](git-g
 Passionate about software development, artificial intelligence, open-source technologies and building real-world applications.
 
 <p>
-  <a href="https://github.com/Yashawantha26"><img src="assets/button-github.svg" alt="GitHub" height="36"></a>
-  <a href="https://www.linkedin.com/in/yashawantha-h-m-48813833a/"><img src="assets/button-linkedin.svg" alt="LinkedIn" height="36"></a>
-  <a href="https://leetcode.com/u/YashawanthaHM/"><img src="assets/button-leetcode.svg" alt="LeetCode" height="36"></a>
+  <a href="https://github.com/Yashawantha26"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/yashawantha-h-m-48813833a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/u/YashawanthaHM/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
 </p>
 
 </div>
@@ -243,7 +241,7 @@ See also the [changelog](git-github-mastery/CHANGELOG.md), the [upload guide](gi
 
 <div align="center">
 
-<img src="assets/footer.svg" alt="" width="100%">
+---
 
 **Developed and Maintained by Yashawantha H M**
 
