@@ -1,0 +1,12 @@
+# operating system files
+.DS_Store
+Thumbs.db
+
+# editors
+.vscode/
+.idea/
+*.swp
+
+# secrets and logs
+.env
+*.log
